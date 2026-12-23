@@ -1,0 +1,12 @@
+item,qty
+STL,4
+D,2
+DB,1
+1 phase,6
+3 phase,3
+S,5
+End cap,4
+STL,2
+DB,2
+1 phase,4
+End cap,2
